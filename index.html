@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sherif Ismail</title>
+<meta name="description" content="Portfolio of Sherif Ismail, English language educator in Mongolia.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/libre-franklin@5/index.css">
+<style>
+  :root {
+    --bg: #f6f8fa; --ink: #15222e; --muted: #526170;
+    --line: #cdd6de; --accent: #1d5088; --band: #12304f; --band-ink: #eef4fa;
+    --draft: #fff0bf; --draft-ink: #594100;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 1.0625rem/1.65 "Libre Franklin Variable", "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid #6da8e6; outline-offset: 3px; }
+  h1, h2, h3, p { margin: 0; }
+  h1, h2 { text-wrap: balance; }
+
+  /* Unfinished text: search for class="todo" and replace each one */
+  .todo { background: var(--draft); color: var(--draft-ink); padding: .05em .3em; }
+
+  .top { background: var(--band); color: var(--band-ink); }
+  nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; padding-block: 1rem; }
+  nav a { color: inherit; text-decoration: none; padding-block: .5rem; }
+  nav a:hover { text-decoration: underline; }
+  .hero { padding-block: clamp(3.5rem, 11vw, 8rem) clamp(3rem, 8vw, 6rem); }
+  h1 { font-size: clamp(2.75rem, 10vw, 5.75rem); font-weight: 650; line-height: 1; letter-spacing: -.035em; }
+  .hero p { margin-top: 1.5rem; max-width: 34rem; font-size: 1.25rem; line-height: 1.5; }
+
+  section { padding-block: clamp(2.5rem, 6vw, 4.5rem); border-bottom: 1px solid var(--line); }
+  h2 { font-size: 1.6rem; font-weight: 650; line-height: 1.2; letter-spacing: -.015em; margin-bottom: 1.5rem; }
+  h3 { font-size: 1.125rem; font-weight: 650; line-height: 1.4; }
+  .body { max-width: 40rem; }
+  .body > * + * { margin-top: 1rem; }
+  .entry + .entry { margin-top: 2rem; }
+  .meta { color: var(--muted); font-size: .975rem; }
+  .entry p:last-child { margin-top: .5rem; }
+  @media (min-width: 48rem) {
+    section .wrap { display: grid; grid-template-columns: 14rem 1fr; gap: 3rem; }
+    h2 { margin: 0; }
+  }
+  footer { padding-block: 2rem 3rem; color: var(--muted); font-size: .9375rem; }
+  footer p { max-width: 42rem; }
+  footer p + p { margin-top: .5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Selected work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hero">
+      <h1>Sherif Ismail</h1>
+      <p>English language educator working in Mongolia.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <div class="body">
+        <p>I am an American English Resident in Mongolia, working with COEE.</p>
+        <p><span class="todo">Add two or three sentences: your background, what you teach, and who you work with.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="body">
+        <article class="entry">
+          <h3>American English Resident</h3>
+          <p class="meta">COEE, Mongolia. September 2026 to September 2028</p>
+          <p><span class="todo">Add one or two sentences on what you do in this role.</span></p>
+        </article>
+        <article class="entry">
+          <h3><span class="todo">Earlier role</span></h3>
+          <p class="meta"><span class="todo">Organization, place, dates</span></p>
+          <p><span class="todo">What you did there.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="body">
+        <article class="entry">
+          <h3><span class="todo">Workshop, course or publication</span></h3>
+          <p><span class="todo">Who it was for, what it covered, and a link if there is one.</span></p>
+        </article>
+        <article class="entry">
+          <h3><span class="todo">Second example</span></h3>
+          <p><span class="todo">Short description.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="body">
+        <p><span class="todo">Add a public email address or LinkedIn link.</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>This is a personal website. The views here are my own and do not represent the U.S. Department of State.</p>
+    <p>&copy; 2026 Sherif Ismail</p>
+  </div>
+</footer>
+</body>
+</html>
