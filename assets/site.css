@@ -184,7 +184,13 @@ input,select,textarea{display:block;width:100%;margin-top:.35rem;font:inherit;fo
 .skyline .win{fill:none;stroke:#b9cbdb;stroke-width:3;stroke-dasharray:4 3}.skyline .mark{fill:none;stroke:var(--gold);stroke-width:4}.skyline .door{fill:var(--link)}
 .skyline .route{fill:none;stroke:var(--sky);stroke-width:2;stroke-dasharray:.008 .012}
 .pl1{fill:#fff}.pl2{fill:var(--gold)}
-.plane{offset-path:path("M168 34C320 -8 600 -2 846 88");offset-distance:62%;animation:fly 4.5s .6s cubic-bezier(.3,.1,.2,1) both}
-@keyframes fly{from{offset-distance:0%}}
+.plane{offset-path:path("M168 34C320 -8 600 -2 880 84");offset-distance:62%;animation:fly 9s 1s infinite both}
+.trail{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:.38;animation:trail 9s 1s infinite both}
+.land-ring{fill:none;stroke:var(--gold);stroke-width:3;opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 9s 1s infinite both}
+.door.lit{animation:lit 9s 1s infinite both}
+@keyframes fly{0%{offset-distance:0%;opacity:0;animation-timing-function:cubic-bezier(.45,.05,.4,1)}5%{opacity:1}60%{offset-distance:100%;opacity:1}66%,100%{offset-distance:100%;opacity:0}}
+@keyframes trail{0%{stroke-dashoffset:1;opacity:1;animation-timing-function:cubic-bezier(.45,.05,.4,1)}60%{stroke-dashoffset:0;opacity:1}88%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes ring{0%,59%{opacity:0;transform:scale(.3)}62%{opacity:1}76%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes lit{0%,60%{fill:var(--link)}66%,88%{fill:var(--gold)}98%,100%{fill:var(--link)}}
 .banner .wrap{padding-bottom:1.5rem}
 @media(max-width:57.99rem){.hero-photo{height:34rem;align-self:start}.hero-text{padding-top:19rem;background:linear-gradient(to top,var(--deep) 47%,rgb(8 28 51/.6) 56%,transparent 72%)}}

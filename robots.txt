@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sherifismail.com/sitemap.xml
