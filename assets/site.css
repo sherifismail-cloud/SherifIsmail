@@ -120,3 +120,6 @@ dialog button{width:3rem;height:3rem;border-radius:50%;border:0;background:#2441
 .mosaic img[src*="guitar"]{object-position:50% 2%}
 .stage{border-radius:.5rem;margin-top:1.75rem}
 @media(min-width:58rem){.mosaic{grid-template-columns:repeat(3,1fr);gap:2rem 1.5rem}}
+.flip{margin-top:2.5rem}
+.mosaic img[src*="selfie"]{object-position:50% 100%}
+@media(min-width:58rem){.mosaic{grid-template-columns:repeat(4,1fr)}.flip{grid-template-columns:1fr 1.7fr}.flip img{order:2}}
