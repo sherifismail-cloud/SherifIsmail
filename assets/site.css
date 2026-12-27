@@ -236,3 +236,8 @@ input,select,textarea{display:block;width:100%;margin-top:.35rem;font:inherit;fo
 .jump+.now{padding-top:clamp(2rem,4vw,3rem)}.cta p{margin-top:.75rem}
 @media(min-width:44rem){.sessions>ul{grid-template-columns:1fr 1fr;align-items:start}}
 .res{margin-top:1rem;font-weight:650}
+
+/* ---- survey results ---- */
+.results{background:var(--navy);color:#fff;padding:clamp(3rem,7vw,5.5rem) 0}.results h2{color:#fff}.results ul{display:grid;gap:2rem;margin-top:2rem;padding:0;list-style:none}
+.results strong{display:block;color:var(--gold);font-size:clamp(2.4rem,5vw,3.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.1}.results h3{color:#fff;font-size:1.2rem;margin-top:.5rem}.results li p{margin-top:.35rem}.results .src{margin-top:2.25rem;color:#c3d6e8}
+@media(min-width:40rem){.results ul{grid-template-columns:1fr 1fr}}@media(min-width:64rem){.results ul{grid-template-columns:repeat(4,1fr)}}
