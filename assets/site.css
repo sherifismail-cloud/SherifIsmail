@@ -187,3 +187,4 @@ input,select,textarea{display:block;width:100%;margin-top:.35rem;font:inherit;fo
 .plane{offset-path:path("M168 34C320 -8 600 -2 846 88");offset-distance:62%;animation:fly 4.5s .6s cubic-bezier(.3,.1,.2,1) both}
 @keyframes fly{from{offset-distance:0%}}
 .banner .wrap{padding-bottom:1.5rem}
+@media(max-width:57.99rem){.hero-photo{height:34rem;align-self:start}.hero-text{padding-top:19rem;background:linear-gradient(to top,var(--deep) 47%,rgb(8 28 51/.6) 56%,transparent 72%)}}
