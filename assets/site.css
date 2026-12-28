@@ -306,3 +306,5 @@ input,select,textarea{display:block;width:100%;margin-top:.35rem;font:inherit;fo
 .me-say{position:absolute;right:-1.6rem;top:4%;background:#fff;color:var(--navy);font-weight:750;font-size:1.35rem;line-height:1;padding:.6em .8em;border-radius:1.1em 1.1em 1.1em .15em;box-shadow:0 6px 18px rgb(8 28 51/.25);opacity:0;scale:.4;transform-origin:0 100%;transition:opacity .25s,scale .35s cubic-bezier(.3,1.5,.5,1);pointer-events:none}.me-say.on{opacity:1;scale:1}
 .me:focus-visible{outline-offset:1.2rem}.me-tip{margin-top:1.75rem;color:var(--muted);font-size:1rem}html:not(.js) .me-tip{display:none}
 @media(min-width:58rem){.me{width:100%}}
+/* full-width map: 100vw counts the scrollbar on computers, so clip the extra */
+.learners{overflow-x:clip}
